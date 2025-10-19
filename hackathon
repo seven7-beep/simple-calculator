@@ -1,0 +1,20 @@
+number1=float(input("FIRST NUMBER:"))        #----------TAKING FIRST NUMBER FROM THE USER-----------
+operation=input("CHOOSE AN OPERATOR ( +, -, *, / ) :")            #----------TAKING SECOND NUMBER FROM THE USER----------
+number2=float(input("SECOND NUMBER:"))   #----------TAKING OPERATOR FROM THE USER---------------
+
+#------PERFORMING OPERATION------
+
+if operation == '+':
+    result=(number1+number2)    #-----FOR ADDITION-----
+    print("result:",result)
+elif operation == '-':
+    result=(number1-number2)    #-----FOR SUBTRACTION---  
+    print("result:",result)
+elif operation == '*':
+    result=(number1*number2)    #-----FOR MULTIPLICATION-
+    print("result:",result)
+elif operation == '/':
+    result=(number1/number2)    #-----FOR DIVISON-------- 
+    print("result:",result)
+else :
+    print("ERROR!!!")
